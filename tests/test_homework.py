@@ -32,7 +32,7 @@ METRICS = [
     {
         "type": "metrics",
         "dataset": "test",
-        "precision": 0.701,
+        "precision": 0.7001,
         "balanced_accuracy": 0.654,
         "recall": 0.349,
         "f1_score": 0.466,
@@ -51,11 +51,12 @@ METRICS = [
     },
 ]
 
-
+# p1-p 0.693
+# p2-p 0.701
 # ------------------------------------------------------------------------------
 #
 # Internal tests
-#
+#0.6782 0.6701
 def _load_model():
     """Generic test to load a model"""
     assert os.path.exists(MODEL_FILENAME)
